@@ -8,11 +8,11 @@ import AddShoppingCartIcon from '@mui/icons-material/AddShoppingCart';
 import { Card, CardContent, CardActions, Typography, Box, Button } from '@mui/material'
 
 const articulosIniciales = [
-  { id: 1, titulo: "anillo de oro", precio: "1.500.000 COP", imagen: "/public/img/images.webp", stock: 5 },
-  { id: 2, titulo: "collar de diamantes", precio: "2.000.000 COP", imagen: "/public/img/collardiamantes.webp", stock: 4 },
-  { id: 3, titulo: "collar de mujer", precio: "18.000.000 COP", imagen: "/public/img/cadena-m.webp", stock: 3 },
-  { id: 4, titulo: "Anillo diamantes negros", precio: "160.000.000 COP", imagen: "/public/img/black.webp", stock: 2 },
-  { id: 5, titulo: "collar oro pendinte", precio: "300.000.000 COP", imagen: "/public/img/yellow.webp", stock: 1 },
+  { id: 1, titulo: "anillo de oro", precio: "1.500.000 COP", imagen: "/img/images.webp", stock: 5 },
+  { id: 2, titulo: "collar de diamantes", precio: "2.000.000 COP", imagen: "/img/collardiamantes.webp", stock: 4 },
+  { id: 3, titulo: "collar de mujer", precio: "18.000.000 COP", imagen: "/img/cadena-m.webp", stock: 3 },
+  { id: 4, titulo: "Anillo diamantes negros", precio: "160.000.000 COP", imagen: "/img/black.webp", stock: 2 },
+  { id: 5, titulo: "collar oro pendiente", precio: "300.000.000 COP", imagen: "/img/yellow.webp", stock: 1 },
 ]
 
 export const Article = () => {
